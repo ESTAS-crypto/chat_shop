@@ -1,0 +1,459 @@
+/* Reset default styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body styles */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #e6f0fa 0%, #f0f8ff 100%);
+    /* Gradasi lembut */
+    color: #2d3748;
+    line-height: 1.8;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+
+/* Header styles */
+
+header {
+    background: linear-gradient(90deg, #4fd1c5, #38b2ac);
+    /* Gradasi header */
+    color: white;
+    padding: 15px 30px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 0 0 10px 10px;
+}
+
+header .logo {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+header nav ul li {
+    margin-left: 25px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #e6fffa;
+    transform: translateY(-2px);
+}
+
+
+/* Main content styles */
+
+main {
+    padding: 100px 30px 80px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+
+/* Notification styles */
+
+.notification {
+    padding: 15px;
+    margin: 20px 0;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: opacity 0.5s ease;
+}
+
+.notification.success {
+    background-color: #c6f6d5;
+    color: #2f855a;
+}
+
+.notification.error {
+    background-color: #fed7d7;
+    color: #9b2c2c;
+}
+
+
+/* Heading styles */
+
+h2,
+h3,
+h4 {
+    margin-bottom: 20px;
+    color: #2d3748;
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 32px;
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+h4 {
+    font-size: 20px;
+}
+
+
+/* Table styles untuk kelola pengguna */
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-bottom: 30px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+table th,
+table td {
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+table th {
+    background: linear-gradient(90deg, #4fd1c5, #38b2ac);
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+table tr:last-child td {
+    border-bottom: none;
+}
+
+table tr:nth-child(even) {
+    background-color: #f7fafc;
+}
+
+table tr:hover {
+    background-color: #edf2f7;
+    transition: background-color 0.3s ease;
+}
+
+
+/* Form styles untuk kategori dan iklan */
+
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;
+}
+
+form:hover {
+    transform: translateY(-5px);
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="file"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #f7fafc;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus,
+form input[type="file"]:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #4fd1c5;
+    box-shadow: 0 0 8px rgba(79, 209, 197, 0.3);
+    outline: none;
+}
+
+form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #4a5568;
+}
+
+form button {
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #4fd1c5, #38b2ac);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+form button:hover {
+    background: linear-gradient(90deg, #38b2ac, #319795);
+    transform: translateY(-2px);
+}
+
+
+/* Inline form adjustments */
+
+form[style*="display:inline"] {
+    display: inline-block;
+    margin-right: 15px;
+    padding: 0;
+    box-shadow: none;
+}
+
+form[style*="display:inline"] input[type="text"],
+form[style*="display:inline"] select,
+form[style*="display:inline"] input[type="number"] {
+    width: auto;
+    display: inline-block;
+    margin-right: 10px;
+    padding: 10px;
+}
+
+
+/* Category list styles */
+
+ul {
+    list-style: none;
+    margin-left: 0;
+    margin-bottom: 30px;
+}
+
+ul li {
+    background: white;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    font-size: 15px;
+    color: #4a5568;
+    transition: transform 0.3s ease;
+}
+
+ul li:hover {
+    transform: translateX(5px);
+}
+
+
+/* Ad management styles */
+
+div {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: transform 0.3s ease;
+}
+
+div:hover {
+    transform: translateY(-5px);
+}
+
+div img {
+    max-width: 120px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+div p {
+    margin: 0;
+    font-size: 15px;
+    color: #4a5568;
+}
+
+
+/* Back button */
+
+.back-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #4fd1c5, #38b2ac);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    text-align: center;
+    transition: background 0.3s ease, transform 0.3s ease;
+    margin-top: 20px;
+}
+
+.back-button:hover {
+    background: linear-gradient(90deg, #38b2ac, #319795);
+    transform: translateY(-2px);
+}
+
+.back-button a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.back-button a:hover {
+    text-decoration: none;
+}
+
+
+/* Footer styles */
+
+footer {
+    background: linear-gradient(90deg, #4fd1c5, #38b2ac);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 10px 10px 0 0;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+footer a {
+    color: #e6fffa;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* Theme switcher button */
+
+#theme-switcher {
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #4fd1c5, #38b2ac);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background 0.3s ease, transform 0.3s ease;
+    margin: 20px 0;
+    display: block;
+}
+
+#theme-switcher:hover {
+    background: linear-gradient(90deg, #38b2ac, #319795);
+    transform: translateY(-2px);
+}
+
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 10px 20px;
+    }
+    header .logo {
+        margin-bottom: 10px;
+    }
+    header nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    header nav ul li {
+        margin: 10px 0;
+    }
+    main {
+        padding: 80px 15px 60px;
+    }
+    table {
+        font-size: 14px;
+    }
+    table th,
+    table td {
+        padding: 10px;
+    }
+    form {
+        padding: 15px;
+    }
+    div {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    div img {
+        max-width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    h2 {
+        font-size: 24px;
+    }
+    h3 {
+        font-size: 20px;
+    }
+    h4 {
+        font-size: 16px;
+    }
+    form input[type="text"],
+    form input[type="number"],
+    form select,
+    form textarea {
+        font-size: 14px;
+        padding: 10px;
+    }
+    form button,
+    .back-button,
+    #theme-switcher {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+}

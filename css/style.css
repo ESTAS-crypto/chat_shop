@@ -1,0 +1,299 @@
+/* Definisikan variabel warna untuk tema biru langit */
+
+:root {
+    --primary-color: #87CEEB;
+    /* Sky blue untuk elemen utama */
+    --secondary-color: #F0F8FF;
+    /* Alice blue, biru sangat terang untuk latar */
+    --accent-color: #4682B4;
+    /* Steel blue untuk aksen dan tombol */
+    --text-color: #333333;
+    /* Abu-abu gelap untuk teks */
+    --background-color: #FFFFFF;
+    /* Putih untuk latar belakang utama */
+}
+
+
+/* Styling umum untuk body */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+
+/* Styling header */
+
+header {
+    background-color: var(--primary-color);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+header nav ul li {
+    margin-right: 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+header nav ul li a:hover {
+    text-decoration: underline;
+}
+
+
+/* Styling link pesan dan dashboard di index.php */
+
+div[style="text-align: right; padding: 10px;"] {
+    background-color: var(--secondary-color);
+    padding: 10px 20px;
+}
+
+.messages-link {
+    position: relative;
+    margin-right: 10px;
+}
+
+.messages-link .unread-count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: #FF4500;
+    /* Oranye-merah untuk notifikasi */
+    color: white;
+    padding: 3px 6px;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* Styling iklan dengan animasi fade-in */
+
+.ad-container {
+    background-color: var(--secondary-color);
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transition: opacity 0.5s ease-in;
+}
+
+.ad-container.show {
+    opacity: 1;
+}
+
+.ad-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+
+/* Styling form (pencarian, login, registrasi) */
+
+form {
+    background-color: var(--secondary-color);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    max-width: 600px;
+    /* Batasi lebar form */
+}
+
+form input,
+form select,
+form textarea,
+form button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid var(--accent-color);
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #4169E1;
+    /* Biru lebih gelap saat fokus */
+    box-shadow: 0 0 5px rgba(65, 105, 225, 0.5);
+}
+
+form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+form button {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #4169E1;
+}
+
+
+/* Styling heading */
+
+h2 {
+    color: var(--accent-color);
+    text-align: center;
+    margin: 20px 0;
+}
+
+
+/* Styling daftar produk */
+
+.product {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.product:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.product img {
+    max-width: 100px;
+    height: auto;
+    float: left;
+    margin-right: 15px;
+    border-radius: 3px;
+}
+
+.product h3 {
+    margin: 0 0 10px 0;
+    color: var(--accent-color);
+    font-size: 18px;
+}
+
+.product p {
+    margin: 5px 0;
+}
+
+.product a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+.product a:hover {
+    text-decoration: underline;
+}
+
+
+/* Styling notifikasi peringatan dan banned */
+
+.warning {
+    background-color: yellow;
+    padding: 10px;
+    margin: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.banned-notice {
+    background-color: red;
+    color: white;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+.banned-notice #countdown {
+    font-weight: bold;
+}
+
+
+/* Styling link umum */
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* Styling footer */
+
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
+
+
+/* Responsivitas */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    header nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    header nav ul li {
+        margin: 10px 0;
+    }
+    .product img {
+        float: none;
+        margin: 0 auto 10px;
+        display: block;
+    }
+    form {
+        margin: 10px;
+    }
+}
+
+
+/* Centering form login dan registrasi */
+
+body>form {
+    max-width: 400px;
+    margin: 50px auto;
+}

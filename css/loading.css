@@ -1,0 +1,406 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #87CEEB, #4682B4);
+    background-size: cover;
+    color: #2d3748;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    position: relative;
+}
+
+.loading-text {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    animation: pulse 1.5s infinite, color-shift 2.5s infinite, sway 2s infinite ease-in-out;
+}
+
+.animation-area {
+    position: relative;
+    height: 300px;
+    width: 100%;
+}
+
+.cloud-bg {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.cloud {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    width: 100px;
+    height: 50px;
+    opacity: 0.8;
+}
+
+.cloud::before,
+.cloud::after {
+    content: '';
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+}
+
+.cloud::before {
+    width: 60px;
+    height: 60px;
+    top: -30px;
+    left: 10px;
+}
+
+.cloud::after {
+    width: 80px;
+    height: 80px;
+    top: -40px;
+    right: 10px;
+}
+
+.cloud1 {
+    left: -100px;
+    top: 20px;
+    animation: drift 10s infinite linear;
+}
+
+.cloud2 {
+    left: -150px;
+    top: 50px;
+    animation: drift 15s infinite linear reverse;
+}
+
+.shopping-bag {
+    width: 120px;
+    height: 90px;
+    background-color: #4682B4;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3);
+    animation: bounce 1s infinite ease-in-out, shake 2s infinite;
+    z-index: 2;
+    position: relative;
+}
+
+.shopping-bag::before {
+    content: '';
+    position: absolute;
+    top: -25px;
+    left: 25px;
+    width: 70px;
+    height: 25px;
+    border: 6px solid #4682B4;
+    border-bottom: none;
+    border-radius: 35px 35px 0 0;
+    animation: handle-wiggle 1.5s infinite;
+}
+
+.shopping-bag::after {
+    content: 'Shop';
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 14px;
+    color: white;
+    font-weight: bold;
+}
+
+.glow {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140px;
+    height: 140px;
+    background: radial-gradient(circle, rgba(135, 206, 235, 0.4) 10%, transparent 70%);
+    animation: glow-pulse 2s infinite;
+    z-index: -1;
+}
+
+.ripple {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 25px;
+    background: radial-gradient(circle, #87CEEB 10%, transparent 70%);
+    opacity: 0;
+    animation: ripple-effect 1.5s infinite;
+    z-index: 1;
+}
+
+.ripple2 {
+    animation-delay: 0.5s;
+}
+
+.ripple3 {
+    animation-delay: 1s;
+}
+
+.item {
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: -30px;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    animation: fall-twist 2.5s ease-in infinite;
+    z-index: 3;
+}
+
+.star {
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+.item1 {
+    left: 35%;
+    animation: fall-twist 2.5s ease-in infinite;
+}
+
+.item2 {
+    left: 45%;
+    animation: fall-twist 2.2s ease-in infinite;
+}
+
+.item3 {
+    left: 55%;
+    animation: fall-twist 2.8s ease-in infinite;
+}
+
+.item4 {
+    left: 25%;
+    animation: fall-twist 2.3s ease-in infinite;
+}
+
+.item5 {
+    left: 65%;
+    animation: fall-twist 2.6s ease-in infinite;
+}
+
+.item-blue {
+    background-color: #87CEEB;
+}
+
+.item-dark {
+    background-color: #4682B4;
+}
+
+.item-white {
+    background-color: #FFFFFF;
+}
+
+.particles {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 60px;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.particles span {
+    position: absolute;
+    background-color: #ADD8E6;
+    border-radius: 50%;
+    animation: sparkle 1.5s infinite ease-out;
+}
+
+.particle1 {
+    width: 6px;
+    height: 6px;
+    left: 10%;
+    animation-delay: 0.2s;
+}
+
+.particle2 {
+    width: 8px;
+    height: 8px;
+    left: 30%;
+    animation-delay: 0.4s;
+}
+
+.particle3 {
+    width: 4px;
+    height: 4px;
+    left: 50%;
+    animation-delay: 0.6s;
+}
+
+.particle4 {
+    width: 5px;
+    height: 5px;
+    left: 70%;
+    animation-delay: 0.8s;
+}
+
+.particle5 {
+    width: 7px;
+    height: 7px;
+    left: 90%;
+    animation-delay: 1s;
+}
+
+.particle6 {
+    width: 6px;
+    height: 6px;
+    left: 40%;
+    animation-delay: 1.2s;
+}
+
+.particle7 {
+    width: 5px;
+    height: 5px;
+    left: 20%;
+    animation-delay: 0.3s;
+}
+
+.particle8 {
+    width: 7px;
+    height: 7px;
+    left: 80%;
+    animation-delay: 0.7s;
+}
+
+@keyframes fall-twist {
+    0% {
+        top: -10%;
+        opacity: 1;
+        transform: rotate(0deg) translateX(0);
+    }
+    50% {
+        transform: rotate(180deg) translateX(10px);
+    }
+    100% {
+        top: 90%;
+        opacity: 0;
+        transform: rotate(360deg) translateX(0);
+    }
+}
+
+@keyframes bounce {
+    0%,
+    100% {
+        transform: translateX(-50%) translateY(0);
+    }
+    50% {
+        transform: translateX(-50%) translateY(-15px);
+    }
+}
+
+@keyframes handle-wiggle {
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(6deg);
+    }
+}
+
+@keyframes ripple-effect {
+    0% {
+        opacity: 0;
+        transform: translateX(-50%) scale(1);
+    }
+    50% {
+        opacity: 0.8;
+    }
+    100% {
+        opacity: 0;
+        transform: translateX(-50%) scale(2);
+    }
+}
+
+@keyframes sparkle {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-50px) scale(0.4);
+        opacity: 0;
+    }
+}
+
+@keyframes pulse {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes color-shift {
+    0%,
+    100% {
+        color: #2d3748;
+    }
+    50% {
+        color: #87CEEB;
+    }
+}
+
+@keyframes drift {
+    0% {
+        transform: translateX(-100px);
+    }
+    100% {
+        transform: translateX(calc(100% + 100px));
+    }
+}
+
+@keyframes shake {
+    0%,
+    100% {
+        transform: translateX(-50%) rotate(0deg);
+    }
+    25% {
+        transform: translateX(-50%) rotate(-3deg);
+    }
+    75% {
+        transform: translateX(-50%) rotate(3deg);
+    }
+}
+
+@keyframes sway {
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(10px);
+    }
+}
+
+@keyframes glow-pulse {
+    0%,
+    100% {
+        opacity: 0.3;
+        transform: translateX(-50%) scale(1);
+    }
+    50% {
+        opacity: 0.6;
+        transform: translateX(-50%) scale(1.1);
+    }
+}

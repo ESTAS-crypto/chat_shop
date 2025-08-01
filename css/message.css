@@ -1,0 +1,271 @@
+/* message.css */
+
+
+/* Gaya dasar untuk halaman pesan */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa, #f0f2f5);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    height: 100vh;
+    /* Memastikan tinggi penuh viewport */
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Gaya untuk header */
+
+header {
+    background: linear-gradient(90deg, #075e54, #128c7e);
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    flex-shrink: 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+
+/* Gaya untuk konten utama */
+
+main.messages-container {
+    flex: 1;
+    /* Mengisi ruang yang tersisa */
+    padding: 20px;
+    overflow-y: auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    margin: 0;
+    /* Menghapus margin untuk layar penuh */
+    width: 100%;
+    /* Mengisi lebar penuh */
+}
+
+h2 {
+    text-align: center;
+    color: #075e54;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+
+/* Gaya untuk pencarian */
+
+.search-bar {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.search-bar input[type="text"] {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.search-bar input[type="text"]:focus {
+    border-color: #075e54;
+    outline: none;
+}
+
+
+/* Gaya untuk daftar pesan */
+
+.message-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.message-list li {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.3s;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.message-list li:hover {
+    background-color: #e0f7fa;
+}
+
+.message-list li a.chat-link {
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.avatar-placeholder {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #075e54;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.username {
+    font-weight: 500;
+    font-size: 16px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.last-message {
+    font-size: 14px;
+    color: #666;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+/* Gaya untuk badge pesan belum dibaca */
+
+.unread-badge {
+    background-color: #075e54;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 50%;
+    font-size: 12px;
+    min-width: 20px;
+    text-align: center;
+}
+
+
+/* Gaya untuk pesan kosong */
+
+.no-messages {
+    text-align: center;
+    color: #666;
+    font-size: 16px;
+    padding: 20px;
+}
+
+
+/* Gaya untuk tombol kembali */
+
+.back-button {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.back-button a {
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(90deg, #075e54, #128c7e);
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background 0.3s;
+    display: inline-block;
+    width: 100%;
+    max-width: 200px;
+    box-sizing: border-box;
+}
+
+.back-button a:hover {
+    background: linear-gradient(90deg, #054d44, #0a6f62);
+}
+
+
+/* Responsivitas */
+
+@media (max-width: 768px) {
+    main.messages-container {
+        padding: 10px;
+    }
+    .search-bar input[type="text"] {
+        width: 100%;
+    }
+    .message-list li {
+        padding: 10px;
+    }
+    .avatar,
+    .avatar-placeholder {
+        width: 40px;
+        height: 40px;
+    }
+    .username {
+        font-size: 14px;
+    }
+    .last-message {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    main.messages-container {
+        padding: 5px;
+    }
+    .user-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .avatar,
+    .avatar-placeholder {
+        width: 30px;
+        height: 30px;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    .username {
+        font-size: 12px;
+    }
+    .last-message {
+        font-size: 10px;
+    }
+    .unread-badge {
+        position: static;
+        margin-left: auto;
+        padding: 3px 8px;
+        font-size: 10px;
+    }
+    .back-button a {
+        padding: 8px 15px;
+        max-width: 150px;
+    }
+}
